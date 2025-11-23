@@ -1,6 +1,6 @@
 # ESP-Reed-Watcher
 
-A simple Go project for monitoring my [ESP-01-based reed switches](https://github.com/smegg99/ESPREEDS)
+A simple Go project for monitoring my [ESP-01-based reed switches](https://github.com/smegg99/ESPREED01)
 
 ## Installation
 
